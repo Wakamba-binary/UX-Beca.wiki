@@ -16,7 +16,7 @@
    - GitHub: pedromcd999
 
 6. **Marco Gari Sáez**  
-   - GitHub: MardDan02
+   - GitHub: MarDan02
 
 7. **Gabriela Prado**  
    - GitHub: gabrielaprado  
