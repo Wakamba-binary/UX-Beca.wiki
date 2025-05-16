@@ -23,3 +23,5 @@
 
 8. **Ernesto Alejandro Martínez Calero**  
    - GitHub: PizzaMan125
+
+## Técnicas aplicadas
