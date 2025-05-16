@@ -25,3 +25,15 @@
    - GitHub: PizzaMan125
 
 ## Técnicas aplicadas
+ 
+Para el desarrollo del proyecto, se emplearon las siguientes técnicas:  
+
+1. **Cuestionario**  
+   Herramienta de recolección de datos estructurada mediante preguntas cerradas o abiertas, diseñada para obtener información directa de los usuarios sobre necesidades, preferencias o experiencias. Su objetivo fue identificar patrones de comportamiento y requerimientos clave para guiar el diseño del sistema.  
+
+2. **Card Sorting**  
+   Método participativo donde los usuarios organizan conceptos o funcionalidades en categorías, facilitando la comprensión de su modelo mental. Se utilizó en formato **abierto** (sin categorías predefinidas) para explorar agrupaciones naturales y en formato **cerrado** para validar estructuras propuestas.  
+
+**Beneficios combinados**:  
+- El cuestionario proporcionó datos cuantitativos y cualitativos generales.  
+- El card sorting permitió diseñar una arquitectura de información intuitiva y centrada en el usuario.  
