@@ -1,25 +1,25 @@
 ## 👥 Integrantes del Proyecto
 
 1. **Iván Alejandro Mederos González**  
-   - GitHub: @Wakamba-binary
+   - GitHub: Wakamba-binary
 
 2. **Sheyla Sotolongo Román**  
-   - GitHub: @ssotolongo 
+   - GitHub: ssotolongo 
 
 3. **Gabriel Paz Ruis**  
-   - GitHub: @coslatte
+   - GitHub: coslatte
 
 4. **Isael Pérez Triana**    
-   - GitHub: @isaelperez
+   - GitHub: IsaelPT
 
 5. **Pedro Miguel Cabrera Dávila**    
-   - GitHub: @pedromcd999
+   - GitHub: pedromcd999
 
 6. **Marco Gari Sáez**  
-   - GitHub: @MardDan02
+   - GitHub: MardDan02
 
 7. **Gabriela Prado**  
-   - GitHub: @gabrielaprado  
+   - GitHub: gabrielaprado  
 
 8. **Ernesto Alejandro Martínez Calero**  
-   - GitHub: @PizzaMan125
+   - GitHub: PizzaMan125
