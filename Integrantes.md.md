@@ -40,6 +40,8 @@ Para el desarrollo del proyecto, se emplearon las siguientes técnicas:
 
 ### Enlaces 
 
-**Cuestionario** https://docs.google.com/forms/d/e/1FAIpQLSdFKHovfb0oKNHtfy3IrJd96niqv51LVCRjWtaUTIrOZ13wzA/viewform?usp=header
+**Cuestionario** 
+https://docs.google.com/forms/d/e/1FAIpQLSdFKHovfb0oKNHtfy3IrJd96niqv51LVCRjWtaUTIrOZ13wzA/viewform?usp=header
 
-**Card Sorting** https://vo39vfaw.optimalworkshop.com/optimalsort/8hymofc4
+**Card Sorting** 
+https://vo39vfaw.optimalworkshop.com/optimalsort/8hymofc4
