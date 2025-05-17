@@ -6,7 +6,7 @@
 2. **Sheyla Sotolongo Román**  
    - GitHub: ssotolongo 
 
-3. **Gabriel Paz Ruis**  
+3. **Gabriel Paz Ruíz**  
    - GitHub: coslatte
 
 4. **Isael Pérez Triana**    
