@@ -11,6 +11,8 @@ En nuestro caso, para la Gestión de Becas se podrían tener los siguientes inve
 
 Se describen los siguientes inventarios:
 
+***
+
 ### Solicitudes de Becas
 
 Registro de postulantes y datos básicos:
@@ -19,6 +21,8 @@ Registro de postulantes y datos básicos:
 |--------------|-------------------|-----------------|--------------------|------------|-----------------|-------------|-----------|-------------------------|
 | BEC-2024-001 | María Pérez       | 12345678A       | <maria@email.com>  | +123456789 | 10/05/2024      | En revisión | Alta      | Pendiente documentación |
 | BEC-2024-002 | Juan López        | 87654321B       | <juan@email.com>   | +987654321 | 12/05/2024      | Aprobada    | Media     | -                       |
+
+***
 
 ### Documentación
 
@@ -29,6 +33,8 @@ Control de archivos adjuntos por solicitante:
 | BEC-2025-001 | No                         | Sí                  |
 | BEC-2025-002 | Sí                         | Sí                  |
 
+***
+
 ### Evaluación
 
 Criterios de selección de puntuación:
@@ -38,6 +44,8 @@ Criterios de selección de puntuación:
 | BEC-2025-001 | 4                           | 8                         | 4                         | 18          | Ana G.    | 15/02/2024       |
 | BEC-2025-002 | 3                           | 9                         | 5                         | 18          | Luis M.   | 16/02/2024       |
 
+***
+
 ### Seguimiento
 
 Renovaciones o indicencias:
@@ -46,7 +54,9 @@ Renovaciones o indicencias:
 |--------------|-----------------|--------------------|-----------------|---------------------|------------------|
 | BEC-2025-001 | 20/01/2025      | Cumple             | Ninguno         | Sí                  | 20/02/2025       |
 
-## Campos
+***
+
+## Información sobre algunos campos
 
 **Solicitud**: Código único para rastrear cada caso (ej: BEC-AÑO-NÚMERO).
 
