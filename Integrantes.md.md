@@ -37,3 +37,9 @@ Para el desarrollo del proyecto, se emplearon las siguientes técnicas:
 **Beneficios combinados**:  
 - El cuestionario proporcionó datos cuantitativos y cualitativos generales.  
 - El card sorting permitió diseñar una arquitectura de información intuitiva y centrada en el usuario.  
+
+### Enlaces 
+
+**Cuestionario** https://docs.google.com/forms/d/e/1FAIpQLSdFKHovfb0oKNHtfy3IrJd96niqv51LVCRjWtaUTIrOZ13wzA/viewform?usp=header
+
+**Card Sorting** https://vo39vfaw.optimalworkshop.com/optimalsort/8hymofc4
