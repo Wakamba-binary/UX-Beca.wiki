@@ -11,8 +11,6 @@ En nuestro caso, para la Gestión de Becas se describen los siguientes inventari
 
 Se describen los siguientes inventarios:
 
-***
-
 ### Datos de Estudiantes Becados
 
 Se describen los Datos Generales sobre los estudiantes que se encuentran en las Becas:
@@ -26,8 +24,6 @@ Registro de estudiantes becados con sus datos básicos:
 | BEC-2024-001 | María Pérez       | 12345678A       | <maria@email.com>  | +123456789 | Pendiente documentación |
 | BEC-2024-002 | Juan López        | 87654321B       | <juan@email.com>   | +987654321 | -                       |
 
-***
-
 #### Documentación
 
 Control de archivos adjuntos por becado:
@@ -37,8 +33,6 @@ Control de archivos adjuntos por becado:
 | BEC-2025-001 | No                         | Sí                  |
 | BEC-2025-002 | Sí                         | Sí                  |
 
-***
-
 #### Evaluación
 
 Evaluaciones en desempeño y características generales del estudiante:
@@ -47,8 +41,6 @@ Evaluaciones en desempeño y características generales del estudiante:
 |--------------|-----------------------------|---------------------------|---------------------------|-------------|-----------|------------------|
 | BEC-2025-001 | 4                           | 8                         | 4                         | 18          | Ana G.    | 15/02/2024       |
 | BEC-2025-002 | 3                           | 9                         | 5                         | 18          | Luis M.   | 16/02/2024       |
-
-***
 
 #### Seguimiento
 
