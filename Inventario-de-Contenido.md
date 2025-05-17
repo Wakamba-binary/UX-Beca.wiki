@@ -13,7 +13,11 @@ Se describen los siguientes inventarios:
 
 ***
 
-### Estudiantes Becados
+### Datos de Estudiantes Becados
+
+Se describen los Datos Generales sobre los estudiantes que se encuentran en las Becas:
+
+#### Estudiantes becados
 
 Registro de estudiantes becados con sus datos básicos:
 
@@ -24,7 +28,7 @@ Registro de estudiantes becados con sus datos básicos:
 
 ***
 
-### Documentación
+#### Documentación
 
 Control de archivos adjuntos por becado:
 
@@ -35,7 +39,7 @@ Control de archivos adjuntos por becado:
 
 ***
 
-### Evaluación
+#### Evaluación
 
 Evaluaciones en desempeño y características generales del estudiante:
 
@@ -46,15 +50,13 @@ Evaluaciones en desempeño y características generales del estudiante:
 
 ***
 
-### Seguimiento
+#### Seguimiento
 
 Renovaciones o indicencias:
 
 | ID Solicitud | Última Revisión | Progreso Académico | Incumplimientos | Renovación Aprobada | Próxima Revisión |
 |--------------|-----------------|--------------------|-----------------|---------------------|------------------|
 | BEC-2025-001 | 20/01/2025      | Cumple             | Ninguno         | Sí                  | 20/02/2025       |
-
-***
 
 ## Información sobre algunos campos
 
