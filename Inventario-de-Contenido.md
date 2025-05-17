@@ -13,22 +13,22 @@ Se describen los siguientes inventarios:
 
 ***
 
-### Solicitudes de Becas
+### Estudiantes Becados
 
-Registro de postulantes y datos básicos:
+Registro de estudiantes becados con sus datos básicos:
 
-| ID Solicitud | Nombre Estudiante | Carné Identidad | Correo Electrónico | Teléfono   | Fecha Solicitud | Estado      | Prioridad | Observaciones           |
-|--------------|-------------------|-----------------|--------------------|------------|-----------------|-------------|-----------|-------------------------|
-| BEC-2024-001 | María Pérez       | 12345678A       | <maria@email.com>  | +123456789 | 10/05/2024      | En revisión | Alta      | Pendiente documentación |
-| BEC-2024-002 | Juan López        | 87654321B       | <juan@email.com>   | +987654321 | 12/05/2024      | Aprobada    | Media     | -                       |
+| ID Estudiante | Nombre Estudiante | Carné Identidad | Correo Electrónico | Teléfono  | Estado       | Observaciones           |
+|--------------|-------------------|-----------------|--------------------|------------|--------------| -------------------------|
+| BEC-2024-001 | María Pérez       | 12345678A       | <maria@email.com>  | +123456789 |  En revisión | Pendiente documentación |
+| BEC-2024-002 | Juan López        | 87654321B       | <juan@email.com>   | +987654321 |  Aprobada    | -                       |
 
 ***
 
 ### Documentación
 
-Control de archivos adjuntos por solicitante:
+Control de archivos adjuntos por becado:
 
-| ID Solicitud | Carné Identidad Verificado | Historial Académico |
+| ID Estudiante | Carné Identidad Verificado | Expediente Académico Actualizado |
 |--------------|----------------------------|---------------------|
 | BEC-2025-001 | No                         | Sí                  |
 | BEC-2025-002 | Sí                         | Sí                  |
@@ -37,7 +37,7 @@ Control de archivos adjuntos por solicitante:
 
 ### Evaluación
 
-Criterios de selección de puntuación:
+Evaluaciones en desempeño y características generales del estudiante:
 
 | ID Solicitud | Rendimmiento Académico (/5) | Situación Económica (/10) | Participación Social (/5) | Total (/20) | Evaluador | Fecha Evaluación |
 |--------------|-----------------------------|---------------------------|---------------------------|-------------|-----------|------------------|
@@ -58,12 +58,6 @@ Renovaciones o indicencias:
 
 ## Información sobre algunos campos
 
-**Solicitud**: Código único para rastrear cada caso (ej: BEC-AÑO-NÚMERO).
+**Expediente Académico Actualizado**: Si se mantiene actualizada la información del estudiante en los registros.
 
-**Beca**: Académica, deportiva, por necesidad económica, etc.
-
-**Urgencia** (Alta/Media/Baja) según vulnerabilidad del estudiante.
-
-**Estado**: En revisión, Aprobada, Rechazada, Pendiente documentación.
-
-**Condiciones**: Requisitos para mantener la beca (ej: notas mínimas).
+**Condiciones**: Requisitos para mantener la beca (ej: mal comportamiento).
