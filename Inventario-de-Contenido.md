@@ -5,7 +5,7 @@
 Un inventario de contenido es un registro detallado de todo el contenido existente en un sitio web, plataforma o sistema de gestión de contenidos.
 Su objetivo es _organizar, analizar y optimizar_ la información disponible para mejorar la estrategia de contenidos, la experiencia del usuario (UX) y el SEO.
 
-En nuestro caso, para la Gestión de Becas se podrían tener los siguientes inventarios:
+En nuestro caso, para la Gestión de Becas se describen los siguientes inventarios:
 
 ## Inventarios
 
@@ -17,10 +17,10 @@ Se describen los siguientes inventarios:
 
 Registro de estudiantes becados con sus datos básicos:
 
-| ID Estudiante | Nombre Estudiante | Carné Identidad | Correo Electrónico | Teléfono  | Estado       | Observaciones           |
-|--------------|-------------------|-----------------|--------------------|------------|--------------| -------------------------|
-| BEC-2024-001 | María Pérez       | 12345678A       | <maria@email.com>  | +123456789 |  En revisión | Pendiente documentación |
-| BEC-2024-002 | Juan López        | 87654321B       | <juan@email.com>   | +987654321 |  Aprobada    | -                       |
+| ID Estudiante | Nombre Estudiante | Carné Identidad | Correo Electrónico | Teléfono  | Observaciones           |
+|--------------|-------------------|-----------------|--------------------|------------|-------------------------|
+| BEC-2024-001 | María Pérez       | 12345678A       | <maria@email.com>  | +123456789 | Pendiente documentación |
+| BEC-2024-002 | Juan López        | 87654321B       | <juan@email.com>   | +987654321 | -                       |
 
 ***
 
